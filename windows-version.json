@@ -1,0 +1,8 @@
+{
+  "latestVersionCode": 2,
+  "latestVersionName": "1.1",
+  "downloadUrl": "https://github.com/muhammadmajidkhanpatwari-maker/SadaAudioDesktop/releases/download/v1.1/SadaAudioSetup-v1.1.exe",
+  "exeDownloadUrl": "https://github.com/muhammadmajidkhanpatwari-maker/SadaAudioDesktop/releases/download/v1.1/SadaAudioSetup-v1.1.exe",
+  "releaseNotes": "v1.1: Added deno runtime & Chrome UI polish.",
+  "forceUpdate": false
+}
